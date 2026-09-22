@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Book an Appointment | SmileCare Dental — Online Booking</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="SmileCare Dental, book appointment, online booking, dentist appointment" name="keywords">
+    <meta content="Book your SmileCare Dental appointment online in under a minute. Choose your service, date and time in four simple steps." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner">
+        <div class="spinner-ring"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="topbar">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-4">
+                    <span><i class="bi bi-geo-alt-fill"></i>123 Smile Street, New York, NY 10001</span>
+                    <a href="mailto:care@smilecaredental.com" class="d-none d-md-inline"><i class="bi bi-envelope-fill"></i>care@smilecaredental.com</a>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <span class="topbar-ticker d-none d-lg-inline"><i class="bi bi-exclamation-triangle-fill"></i>Dental emergency? Same-day slots available today</span>
+                    <div class="topbar-lang dropdown">
+                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown"><i class="bi bi-globe2"></i>English</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item active" href="#" data-lang="en">English</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="es">Espa&ntilde;ol</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="fr">Fran&ccedil;ais</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="zh">中文</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="ar">العربية</a></li>
+                        </ul>
+                    </div>
+                    <a href="tel:+01234567890" class="topbar-phone d-none d-sm-inline"><i class="bi bi-telephone-fill"></i>+1 (012) 345-6789</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar site-navbar navbar-expand-lg" id="siteNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <span class="brand-mark">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.6 2 6.6 3 5.1 5S2.6 9.5 2.6 12c0 2 .5 4.5 1.5 6 .9 1.2 1.5 2.3 2 4 .3 1 .8 1.5 1.5 1.5.6 0 1-.5 1.2-1.3.5-1.7 1.1-2.4 3.2-2.4s2.7.7 3.2 2.4c.2.8.6 1.3 1.2 1.3.7 0 1.2-.5 1.5-1.5.5-1.7 1.1-2.8 2-4 1-1.5 1.5-4 1.5-6S18.4 5.5 16.9 5 15.4 2 12 2z"/></svg>
+                </span>
+                <span class="brand-text">SmileCare<em>Dental</em></span>
+            </a>
+            <div class="d-flex align-items-center gap-2">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <i class="bi bi-moon-fill"></i>
+                    <i class="bi bi-sun-fill"></i>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="nav-burger"><span></span><span></span><span></span></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="navbar-cta">
+                    <a href="quote.html" class="btn btn-glow">Book Appointment <i class="bi bi-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <section class="page-header">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="container position-relative">
+            <span class="eyebrow eyebrow-light justify-content-center wow fadeInUp">Online Booking</span>
+            <h1 class="wow fadeInUp" data-wow-delay=".1s">Book Your Appointment</h1>
+            <div class="breadcrumb-custom wow fadeInUp" data-wow-delay=".2s">
+                <a href="index.html">Home</a>
+                <i class="bi bi-circle-fill"></i>
+                <span>Book Appointment</span>
+            </div>
+        </div>
+    </section>
+    <!-- Page Header End -->
+
+
+    <!-- Booking Start -->
+    <section class="section">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="d-flex flex-column gap-4">
+                        <div class="working-hours wow fadeInLeft" data-wow-delay=".1s">
+                            <div class="blob blob-1"></div>
+                            <div class="position-relative">
+                                <h3><i class="bi bi-clock-history me-2"></i>Clinic Hours</h3>
+                                <div class="wh-row"><span class="wh-day">Monday — Friday</span><span class="wh-time">8:00 AM — 7:00 PM</span></div>
+                                <div class="wh-row"><span class="wh-day">Saturday</span><span class="wh-time">9:00 AM — 4:00 PM</span></div>
+                                <div class="wh-row"><span class="wh-day">Sunday</span><span class="wh-time">9:00 AM — 2:00 PM</span></div>
+                                <div class="wh-row closed"><span class="wh-day">Emergency</span><span class="wh-time">24 / 7</span></div>
+                            </div>
+                        </div>
+
+                        <div class="emergency-block wow fadeInLeft" data-wow-delay=".2s">
+                            <span class="eyebrow eyebrow-light">Dental Emergency?</span>
+                            <h3 class="mt-2 mb-2">Don't wait in pain.</h3>
+                            <p class="mb-3 text-white-50">Call now and our team will find you a same-day slot.</p>
+                            <a href="tel:+01234567890" class="em-phone"><i class="bi bi-telephone-fill"></i>+1 (012) 345-6789</a>
+                            <br>
+                            <a href="contact.html" class="btn btn-light-solid">See Location &amp; Directions</a>
+                        </div>
+
+                        <div class="contact-card wow fadeInLeft" data-wow-delay=".3s">
+                            <div class="cc-icon"><i class="bi bi-geo-alt"></i></div>
+                            <div>
+                                <h5>Visit Our Clinic</h5>
+                                <p>123 Smile Street, New York, NY 10001<br>Free parking on-site</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wizard -->
+                <div class="col-lg-8">
+                    <div class="booking-wizard wow fadeInRight" data-wow-delay=".15s" id="bookingWizard">
+                        <div class="step-indicator">
+                            <div class="step active" data-step="1"><span class="step-num">1</span>Your Details</div>
+                            <div class="step" data-step="2"><span class="step-num">2</span>Service</div>
+                            <div class="step" data-step="3"><span class="step-num">3</span>Date &amp; Time</div>
+                            <div class="step" data-step="4"><span class="step-num">4</span>Confirm</div>
+                        </div>
+
+                        <!-- Step 1: Details -->
+                        <div class="step-panel active" data-step="1">
+                            <h3>Tell us about yourself</h3>
+                            <p class="panel-sub">We'll use these details to confirm your booking.</p>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Full name</label>
+                                    <input type="text" class="form-control form-flat js-name" placeholder="e.g. Jane Smith">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Phone number</label>
+                                    <input type="tel" class="form-control form-flat" placeholder="(000) 000-0000">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Email address</label>
+                                    <input type="email" class="form-control form-flat" placeholder="you@email.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold">Are you a new patient?</label>
+                                    <select class="form-select form-flat">
+                                        <option selected>New patient</option>
+                                        <option>Returning patient</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-bold">Anything we should know? (optional)</label>
+                                    <textarea class="form-control form-flat" rows="3" placeholder="Describe your concern, symptoms or preference"></textarea>
+                                </div>
+                            </div>
+                            <div class="wizard-actions">
+                                <span></span>
+                                <button class="btn btn-glow js-next" type="button">Continue to Service <i class="bi bi-arrow-right ms-1"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Service -->
+                        <div class="step-panel" data-step="2">
+                            <h3>Choose a service</h3>
+                            <p class="panel-sub">Not sure? Pick "General Check-Up" — we'll guide you from there.</p>
+                            <div class="row g-3">
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-stethoscope"></i></div>
+                                        <h5>General Check-Up</h5>
+                                        <p>Exam, cleaning &amp; digital X-rays.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-smile-beam"></i></div>
+                                        <h5>Cosmetic Dentistry</h5>
+                                        <p>Veneers, bonding &amp; smile design.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-crown"></i></div>
+                                        <h5>Dental Implants</h5>
+                                        <p>Permanent tooth replacement.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-bezier-curve"></i></div>
+                                        <h5>Invisalign</h5>
+                                        <p>Clear aligner treatment.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-magic"></i></div>
+                                        <h5>Teeth Whitening</h5>
+                                        <p>One-visit professional whitening.</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="service-option">
+                                        <span class="opt-check"><i class="bi bi-check"></i></span>
+                                        <div class="opt-icon"><i class="fa fa-ambulance"></i></div>
+                                        <h5>Emergency Care</h5>
+                                        <p>Same-day pain &amp; urgent care.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wizard-actions">
+                                <button class="btn btn-ghost js-prev" type="button"><i class="bi bi-arrow-left me-1"></i> Back</button>
+                                <button class="btn btn-glow js-next" type="button">Choose Date &amp; Time <i class="bi bi-arrow-right ms-1"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Date & Time -->
+                        <div class="step-panel" data-step="3">
+                            <h3>Pick a date</h3>
+                            <p class="panel-sub">We hold slots daily. Choose what works for you.</p>
+                            <div class="row g-3 mb-4">
+                                <div class="col-3">
+                                    <div class="date-option" data-value="Mon, Aug 03">
+                                        <div class="d-day">Mon</div><div class="d-num">03</div><div class="d-month">AUG</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="date-option" data-value="Tue, Aug 04">
+                                        <div class="d-day">Tue</div><div class="d-num">04</div><div class="d-month">AUG</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="date-option" data-value="Wed, Aug 05">
+                                        <div class="d-day">Wed</div><div class="d-num">05</div><div class="d-month">AUG</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="date-option" data-value="Thu, Aug 06">
+                                        <div class="d-day">Thu</div><div class="d-num">06</div><div class="d-month">AUG</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h3 class="mt-2">Pick a time</h3>
+                            <p class="panel-sub">Morning and afternoon slots available.</p>
+                            <div class="row g-2 mb-3">
+                                <div class="col-4 col-md-2"><div class="time-option">9:00 AM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">10:00 AM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">11:30 AM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">1:00 PM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">2:30 PM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">4:00 PM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">5:00 PM</div></div>
+                                <div class="col-4 col-md-2"><div class="time-option">6:00 PM</div></div>
+                            </div>
+
+                            <div class="wizard-actions">
+                                <button class="btn btn-ghost js-prev" type="button"><i class="bi bi-arrow-left me-1"></i> Back</button>
+                                <button class="btn btn-glow js-next" type="button">Review Booking <i class="bi bi-arrow-right ms-1"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Confirm -->
+                        <div class="step-panel" data-step="4">
+                            <h3>Confirm your booking</h3>
+                            <p class="panel-sub">Take a moment to review — then confirm and we'll do the rest.</p>
+                            <div class="review-summary">
+                                <div class="rs-row"><span class="rs-label"><i class="bi bi-person me-2"></i>Name</span><span class="rs-value rs-name">Your Name</span></div>
+                                <div class="rs-row"><span class="rs-label"><i class="bi bi-briefcase me-2"></i>Service</span><span class="rs-value rs-service">General Check-Up</span></div>
+                                <div class="rs-row"><span class="rs-label"><i class="bi bi-calendar-week me-2"></i>Date</span><span class="rs-value rs-date">Not selected</span></div>
+                                <div class="rs-row"><span class="rs-label"><i class="bi bi-clock me-2"></i>Time</span><span class="rs-value rs-time">Not selected</span></div>
+                                <div class="rs-row"><span class="rs-label"><i class="bi bi-geo-alt me-2"></i>Location</span><span class="rs-value">123 Smile Street, NYC</span></div>
+                            </div>
+                            <p class="mt-3 mb-0 small text-muted"><i class="bi bi-info-circle me-1"></i>By confirming you agree to our appointment policy. You'll receive a confirmation call within 24 hours.</p>
+                            <div class="wizard-actions">
+                                <button class="btn btn-ghost js-prev" type="button"><i class="bi bi-arrow-left me-1"></i> Back</button>
+                                <button class="btn btn-glow js-confirm" type="button"><i class="bi bi-check-circle me-1"></i> Confirm Booking</button>
+                            </div>
+                        </div>
+
+                        <!-- Success -->
+                        <div class="wizard-success" style="display:none;">
+                            <div class="success-icon"><i class="bi bi-check"></i></div>
+                            <h3 class="mb-2">Booking Confirmed!</h3>
+                            <p class="panel-sub">Thank you! Your appointment request has been received. Our team will call you shortly to confirm your slot.</p>
+                            <div class="d-flex flex-wrap justify-content-center gap-2">
+                                <a href="index.html" class="btn btn-glow">Back to Home</a>
+                                <a href="tel:+01234567890" class="btn btn-ghost"><i class="bi bi-telephone-fill me-1"></i>Need to reschedule?</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Booking End -->
+
+
+    <!-- Footer Start -->
+    <footer class="site-footer">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="container position-relative">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand d-inline-flex align-items-center gap-2" href="index.html">
+                        <span class="brand-mark">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.6 2 6.6 3 5.1 5S2.6 9.5 2.6 12c0 2 .5 4.5 1.5 6 .9 1.2 1.5 2.3 2 4 .3 1 .8 1.5 1.5 1.5.6 0 1-.5 1.2-1.3.5-1.7 1.1-2.4 3.2-2.4s2.7.7 3.2 2.4c.2.8.6 1.3 1.2 1.3.7 0 1.2-.5 1.5-1.5.5-1.7 1.1-2.8 2-4 1-1.5 1.5-4 1.5-6S18.4 5.5 16.9 5 15.4 2 12 2z"/></svg>
+                        </span>
+                        <span class="brand-text">SmileCare<em>Dental</em></span>
+                    </a>
+                    <p class="footer-brand-desc">Modern, painless dentistry for the whole family. Visit us for care that feels personal, professional and genuinely gentle.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-arrow-right"></i>Home</a></li>
+                        <li><a href="about.html"><i class="bi bi-arrow-right"></i>About Us</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Our Services</a></li>
+                        <li><a href="team.html"><i class="bi bi-arrow-right"></i>Meet the Team</a></li>
+                        <li><a href="testimonial.html"><i class="bi bi-arrow-right"></i>Reviews</a></li>
+                        <li><a href="contact.html"><i class="bi bi-arrow-right"></i>Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Popular Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Cosmetic Dentistry</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Dental Implants</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Invisalign</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Teeth Whitening</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Pediatric Dentistry</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Emergency Care</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5>Get In Touch</h5>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="bi bi-geo-alt-fill"></i>123 Smile Street, New York, NY 10001</li>
+                        <li><i class="bi bi-telephone-fill"></i><a href="tel:+01234567890">+1 (012) 345-6789</a></li>
+                        <li><i class="bi bi-envelope-fill"></i><a href="mailto:care@smilecaredental.com">care@smilecaredental.com</a></li>
+                    </ul>
+                    <h5 class="mt-4">Opening Hours</h5>
+                    <ul class="footer-links footer-hours">
+                        <li><span>Mon — Fri</span><span class="fh-time">8:00 AM — 7:00 PM</span></li>
+                        <li><span>Saturday</span><span class="fh-time">9:00 AM — 4:00 PM</span></li>
+                        <li><span>Sunday</span><span class="fh-time" style="color:#F87171;">Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <span>&copy; <a href="index.html">SmileCare Dental</a>. All Rights Reserved.</span>
+                <span>Designed with care · Powered by <a href="#">AXX፩</a></span>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
