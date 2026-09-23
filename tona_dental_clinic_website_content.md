@@ -10,7 +10,7 @@
 
 ## 1. Quick Contact & Essential Details
 
-* **Clinic Name:** Tona Dental Clinic (ቶና የጥርስ ህክምና ክሊኒክ)
+* **Clinic Name:** Tona Dental Clinic (ጦና የጥርስ ህክምና ክሊኒክ)
 
 * **Tagline:** Quality Dental Care for Healthy Smiles in Wolaita Sodo
 
