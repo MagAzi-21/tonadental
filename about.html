@@ -58,8 +58,12 @@
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown"><i
                                 class="bi bi-globe2"></i>English</a>
                         <ul class="dropdown-menu dropdown-menu-end">
-                            <li><a class="dropdown-item active" href="index.html">English</a></li>
-                            <li><a class="dropdown-item" href="index-amh.html">አማርኛ (Amharic)</a></li>
+                            <li><a class="dropdown-item active" href="about.html" data-lang="en">English</a></li>
+                            <li><a class="dropdown-item" href="about-amh.html" data-lang="amh">አማርኛ (Amharic)</a></li>
+                            <li><a class="dropdown-item" href="about-spa.html" data-lang="spa">Español</a></li>
+                            <li><a class="dropdown-item" href="about-ita.html" data-lang="ita">Italiano</a></li>
+                            <li><a class="dropdown-item" href="about-fra.html" data-lang="fra">Français</a></li>
+                            <li><a class="dropdown-item" href="about-ara.html" data-lang="ara">العربية</a></li>
                         </ul>
                     </div>
                     <a href="tel:+251916350609" class="topbar-phone d-none d-sm-inline"><i
@@ -147,29 +151,43 @@
                     </div>
                 </div>
                 <div class="col-lg-6 wow fadeInRight" data-wow-delay=".2s">
-                    <span class="eyebrow">Who We Are</span>
-                    <h2 class="mt-3 mb-4" style="font-size:clamp(1.9rem,3.2vw,2.7rem);">Accessible, Patient-Centered
-                        Dental Care in Wolaita Sodo</h2>
-                    <p class="mb-3">Welcome to Tona Dental Clinic. We are dedicated to providing compassionate,
-                        high-quality, and affordable oral health services to individuals and families across Wolaita Sodo
-                        and surrounding communities. From preventive cleanings to pain relief, extractions, and
-                        restorative procedures, our goal is to help you maintain a pain-free, confident smile.</p>
-                    <p class="mb-4">Tona Dental Clinic was founded to bring accessible, patient-centered dental care to
-                        Wolaita Sodo. We believe that good oral hygiene is essential to overall health. Our practice
-                        emphasizes hygienic clinical standards, patient comfort, and clear communication before, during,
-                        and after every procedure.</p>
-                    <ul class="check-list mb-4">
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Central Location:</strong>
-                            Conveniently located right opposite Wolaita Sodo Stadium.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Experienced Team:</strong> Skilled
-                            dental professionals focused on pain-free, gentle treatments.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Hygiene &amp; Safety:</strong>
-                            Strict sterilization protocols for all instruments and equipment.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Affordable &amp; Honest:</strong>
-                            Clear, transparent pricing with treatment options tailored to your needs.</li>
-                    </ul>
-                    <a href="service.html" class="btn btn-glow">View Our Services <i
-                            class="bi bi-arrow-right ms-1"></i></a>
+                    <div class="about-content">
+                        <span class="eyebrow">Who We Are</span>
+                        <h2 class="mt-3 mb-4" style="font-size:clamp(1.9rem,3.2vw,2.7rem);">Accessible, Patient-Centered Dental Care in Wolaita Sodo</h2>
+                        <p class="mb-3">Welcome to Tona Dental Clinic. We are dedicated to providing compassionate, high-quality, and affordable oral health services to individuals and families across Wolaita Sodo and surrounding communities. From preventive cleanings to pain relief, extractions, and restorative procedures, our goal is to help you maintain a pain-free, confident smile.</p>
+                        <p class="mb-4">Tona Dental Clinic was founded to bring accessible, patient-centered dental care to Wolaita Sodo. We believe that good oral hygiene is essential to overall health. Our practice emphasizes hygienic clinical standards, patient comfort, and clear communication before, during, and after every procedure.</p>
+                        <ul class="about-pillars mb-4">
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Central Location</h4>
+                                    <p>Conveniently located right opposite Wolaita Sodo Stadium.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-people-fill"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Experienced Team</h4>
+                                    <p>Skilled dental professionals focused on pain-free, gentle treatments.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-shield-check"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Hygiene &amp; Safety</h4>
+                                    <p>Strict sterilization protocols for all instruments and equipment.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-cash-coin"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Affordable &amp; Honest</h4>
+                                    <p>Clear, transparent pricing with treatment options tailored to your needs.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <a href="service.html" class="btn btn-glow">View Our Services <i class="bi bi-arrow-right ms-1"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -216,6 +234,9 @@
                         </div>
                     </div>
                 </div>
+            </div>
+            <div class="text-center mt-5 wow fadeInUp" data-wow-delay=".4s">
+                <a href="feature.html" class="btn btn-glow">Explore All Features &amp; Standards <i class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
     </section>
@@ -336,12 +357,14 @@
                 <div class="col-lg-3 col-md-6">
                     <h5>Dental Services</h5>
                     <ul class="footer-links">
-                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Dental Checkup &amp; Consult</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Dental Checkup &amp; Consult</a>
+                        </li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Teeth Cleaning (Scaling)</a></li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Tooth Extractions</a></li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Fillings &amp; Restorations</a></li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Root Canal Treatment</a></li>
-                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Crowns, Bridges &amp; Dentures</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Crowns, Bridges &amp; Dentures</a>
+                        </li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Pediatric Dental Care</a></li>
                         <li><a href="service.html"><i class="bi bi-arrow-right"></i>Emergency Dental Care</a></li>
                     </ul>
@@ -389,6 +412,9 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "PycV8BTgrFIopfWA9Y6jI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
 </body>
 
 </html>

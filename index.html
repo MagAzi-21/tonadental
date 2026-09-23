@@ -60,8 +60,12 @@
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown"><i
                                 class="bi bi-globe2"></i>English</a>
                         <ul class="dropdown-menu dropdown-menu-end">
-                            <li><a class="dropdown-item active" href="index.html">English</a></li>
-                            <li><a class="dropdown-item" href="index-amh.html">አማርኛ (Amharic)</a></li>
+                            <li><a class="dropdown-item active" href="index.html" data-lang="en">English</a></li>
+                            <li><a class="dropdown-item" href="index-amh.html" data-lang="amh">አማርኛ (Amharic)</a></li>
+                            <li><a class="dropdown-item" href="index-spa.html" data-lang="spa">Español</a></li>
+                            <li><a class="dropdown-item" href="index-ita.html" data-lang="ita">Italiano</a></li>
+                            <li><a class="dropdown-item" href="index-fra.html" data-lang="fra">Français</a></li>
+                            <li><a class="dropdown-item" href="index-ara.html" data-lang="ara">العربية</a></li>
                         </ul>
                     </div>
                     <a href="tel:+251916350609" class="topbar-phone d-none d-sm-inline"><i
@@ -132,7 +136,7 @@
                     <div class="hero-actions wow fadeInUp" data-wow-delay=".3s">
                         <a href="tel:+251916350609" class="btn btn-glow btn-lg"><i
                                 class="bi bi-telephone-fill me-2"></i>Call for Appointment</a>
-                        <a href="#services" class="btn btn-ghost btn-lg">View Our Services</a>
+                        <a href="service.html" class="btn btn-ghost btn-lg">View Our Services</a>
                     </div>
 
                 </div>
@@ -247,40 +251,62 @@
                     </div>
                 </div>
                 <div class="col-lg-6 wow fadeInRight" data-wow-delay=".2s">
-                    <span class="eyebrow">About Tona Dental Clinic</span>
-                    <h2 class="mt-3 mb-4" style="font-size:clamp(1.9rem,3.2vw,2.7rem);">Accessible, Patient-Centered
-                        Dental Care in Wolaita Sodo</h2>
-                    <p class="mb-3">Welcome to Tona Dental Clinic. We are dedicated to providing compassionate,
-                        high-quality, and affordable oral health services to individuals and families across Wolaita
-                        Sodo and surrounding communities. From preventive cleanings to pain relief, extractions, and
-                        restorative procedures, our goal is to help you maintain a pain-free, confident smile.</p>
-                    <p class="mb-4">Tona Dental Clinic was founded to bring accessible, patient-centered dental care to
-                        Wolaita Sodo. We believe that good oral hygiene is essential to overall health. Our practice
-                        emphasizes hygienic clinical standards, patient comfort, and clear communication before, during,
-                        and after every procedure.</p>
-                    <ul class="check-list mb-4">
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Central Location:</strong>
-                            Conveniently located right opposite Wolaita Sodo Stadium.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Experienced Team:</strong>
-                            Skilled dental professionals focused on pain-free, gentle treatments.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Hygiene &amp; Safety:</strong>
-                            Strict sterilization protocols for all instruments and equipment.</li>
-                        <li><i class="bi bi-check-circle-fill text-primary"></i><strong>Affordable &amp;
-                                Honest:</strong> Clear, transparent pricing with treatment options tailored to your
-                            needs.</li>
-                    </ul>
-                    <div class="d-flex flex-wrap align-items-center gap-4 mt-4">
-                        <a href="about.html" class="btn btn-glow">Learn More About Us <i
-                                class="bi bi-arrow-right ms-1"></i></a>
-                        <div>
-                            <a href="tel:+251916350609" class="d-flex align-items-center gap-3">
-                                <span class="feature-icon"><i class="bi bi-telephone-fill"></i></span>
-                                <span>
-                                    <small class="text-muted d-block">Direct appointment &amp; emergency line</small>
-                                    <strong class="fs-4 text-primary" style="color:var(--ocean)!important;">+251 91 635
-                                        0609</strong>
-                                </span>
-                            </a>
+                    <div class="about-content">
+                        <span class="eyebrow">About Tona Dental Clinic</span>
+                        <h2 class="mt-3 mb-4" style="font-size:clamp(1.9rem,3.2vw,2.7rem);">Accessible, Patient-Centered
+                            Dental Care in Wolaita Sodo</h2>
+                        <p class="mb-3">Welcome to Tona Dental Clinic. We are dedicated to providing compassionate,
+                            high-quality, and affordable oral health services to individuals and families across Wolaita
+                            Sodo and surrounding communities. From preventive cleanings to pain relief, extractions, and
+                            restorative procedures, our goal is to help you maintain a pain-free, confident smile.</p>
+                        <p class="mb-4">Tona Dental Clinic was founded to bring accessible, patient-centered dental care
+                            to Wolaita Sodo. We believe that good oral hygiene is essential to overall health. Our
+                            practice emphasizes hygienic clinical standards, patient comfort, and clear communication
+                            before, during, and after every procedure.</p>
+                        <ul class="about-pillars mb-4">
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Central Location</h4>
+                                    <p>Conveniently located right opposite Wolaita Sodo Stadium.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-people-fill"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Experienced Team</h4>
+                                    <p>Skilled dental professionals focused on pain-free, gentle treatments.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-shield-check"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Hygiene &amp; Safety</h4>
+                                    <p>Strict sterilization protocols for all instruments and equipment.</p>
+                                </div>
+                            </li>
+                            <li class="pillar-item">
+                                <div class="pillar-icon"><i class="bi bi-cash-coin"></i></div>
+                                <div class="pillar-text">
+                                    <h4>Affordable &amp; Honest</h4>
+                                    <p>Clear, transparent pricing with treatment options tailored to your needs.</p>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="d-flex flex-wrap align-items-center gap-4 mt-4">
+                            <a href="about.html" class="btn btn-glow">Learn More About Us <i
+                                    class="bi bi-arrow-right ms-1"></i></a>
+                            <div>
+                                <a href="tel:+251916350609" class="d-flex align-items-center gap-3">
+                                    <span class="feature-icon"><i class="bi bi-telephone-fill"></i></span>
+                                    <span>
+                                        <small class="text-muted d-block">Direct appointment &amp; emergency
+                                            line</small>
+                                        <strong class="fs-4 text-primary" style="color:var(--ocean)!important;">+251 91
+                                            635 0609</strong>
+                                    </span>
+                                </a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -301,101 +327,121 @@
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".1s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-stethoscope"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-stethoscope"></i></div>
+                        <div class="service-card-body">
                             <h3>General Dental Checkup &amp; Consultation</h3>
-                            <p>Thorough dental examination, diagnosis of oral conditions, digital imaging consultation,
-                                and personalized treatment planning.</p>
+                            <p>Thorough dental examination, diagnosis of oral conditions, and personalized treatment
+                                planning.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Book Visit <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Appointment</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".2s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-teeth"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-teeth"></i></div>
+                        <div class="service-card-body">
                             <h3>Teeth Cleaning (Scaling &amp; Polishing)</h3>
-                            <p>Removal of plaque, tartar, and surface stains to prevent gum disease (gingivitis), reduce
-                                bad breath, and maintain healthy gums.</p>
+                            <p>Removal of plaque, tartar, and surface stains to prevent gum disease and maintain healthy
+                                gums.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Book Cleaning <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Cleaning</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-tooth"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-tooth"></i></div>
+                        <div class="service-card-body">
                             <h3>Tooth Extractions (Simple &amp; Surgical)</h3>
-                            <p>Safe, hygienic, and pain-managed removal of severely damaged, decayed, or problematic
-                                teeth, including impacted wisdom teeth.</p>
+                            <p>Safe, hygienic, and pain-managed removal of severely damaged teeth, including wisdom
+                                teeth.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Learn More <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Consultation</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".4s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-shield-alt"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-shield-alt"></i></div>
+                        <div class="service-card-body">
                             <h3>Dental Fillings &amp; Restorations</h3>
-                            <p>Composite tooth-colored fillings and restorative treatments to repair cavities, restore
-                                tooth structure, and prevent further decay.</p>
+                            <p>Composite tooth-colored fillings and restorative treatments to repair cavities and
+                                restore tooth structure.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Learn More <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Filling</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".1s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-procedures"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-procedures"></i></div>
+                        <div class="service-card-body">
                             <h3>Root Canal Treatment (Endodontics)</h3>
-                            <p>Procedure to treat infected or inflamed tooth pulp, relieving toothache while saving your
-                                natural tooth from extraction.</p>
+                            <p>Procedure to treat infected tooth pulp, relieving toothache while saving your natural
+                                tooth.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Learn More <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Consultation</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".2s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-crown"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-crown"></i></div>
+                        <div class="service-card-body">
                             <h3>Crowns, Bridges &amp; Dentures</h3>
-                            <p>Custom replacements for missing or broken teeth to restore your ability to chew
-                                comfortably and smile naturally.</p>
+                            <p>Custom replacements for missing or broken teeth to restore your ability to chew and smile
+                                naturally.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Learn More <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Consultation</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".3s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-baby"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-baby"></i></div>
+                        <div class="service-card-body">
                             <h3>Pediatric / Children's Dental Care</h3>
-                            <p>Gentle dental visits for children, fluoride treatments, and habits counseling designed to
-                                build positive dental experiences.</p>
+                            <p>Gentle dental visits for children, fluoride treatments, and habits counseling for healthy
+                                growth.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Learn More <i
-                                class="bi bi-arrow-right"></i></a>
+                        <div class="service-card-footer">
+                            <a href="quote.html" class="service-link"><span>Book Pediatric Visit</span><i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".4s">
-                    <div class="service-card h-100 d-flex flex-column justify-content-between">
-                        <div>
-                            <div class="service-icon"><i class="fa fa-ambulance"></i></div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fa fa-ambulance"></i></div>
+                        <div class="service-card-body">
                             <h3>Emergency Dental Care</h3>
-                            <p>Immediate relief for severe tooth pain, broken teeth, facial swelling, or dental trauma.
-                                Walk-ins and emergency calls welcome.</p>
+                            <p>Immediate relief for severe tooth pain, broken teeth, or facial swelling. Urgent calls
+                                welcome.</p>
                         </div>
-                        <a href="tel:+251916350609" class="service-link mt-3">Call Urgent <i
-                                class="bi bi-telephone-fill"></i></a>
+                        <div class="service-card-footer">
+                            <a href="tel:+251916350609" class="service-link"><span>Call Emergency Line</span><i
+                                    class="bi bi-telephone-fill"></i></a>
+                        </div>
                     </div>
                 </div>
+            </div>
+            <div class="text-center mt-5 wow fadeInUp" data-wow-delay=".2s">
+                <a href="service.html" class="btn btn-glow">View Detailed Services &amp; Information <i
+                        class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
     </section>
@@ -495,54 +541,67 @@
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".1s">
                     <div class="doctor-card">
                         <div class="doctor-img">
-                            <img src="img/team-1.jpg" alt="Dr. Sarah Mitchell">
+                            <img src="img/team-1.jpg" alt="Dr. Bereket Tadesse">
                             <div class="doctor-social">
-                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="tel:+251916350609" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
+                                <a href="mailto:info@tonadental.com" aria-label="Email"><i
+                                        class="bi bi-envelope-fill"></i></a>
+                                <a href="quote.html" aria-label="Book Appointment"><i
+                                        class="bi bi-calendar2-check"></i></a>
                             </div>
                         </div>
                         <div class="doctor-info">
-                            <h4>Dr. Sarah Mitchell</h4>
-                            <span class="doctor-role">Chief Dental Surgeon</span>
-                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>15+ years experience</span>
+                            <h4>Dr. Bereket Tadesse</h4>
+                            <span class="doctor-role">Senior Dental Surgeon &amp; Clinical Lead</span>
+                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>Oral Surgery &amp;
+                                Restorations</span>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".25s">
                     <div class="doctor-card">
                         <div class="doctor-img">
-                            <img src="img/team-2.jpg" alt="Dr. James Carter">
+                            <img src="img/team-2.jpg" alt="Dr. Selamawit Alemu">
                             <div class="doctor-social">
-                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="tel:+251916350609" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
+                                <a href="mailto:info@tonadental.com" aria-label="Email"><i
+                                        class="bi bi-envelope-fill"></i></a>
+                                <a href="quote.html" aria-label="Book Appointment"><i
+                                        class="bi bi-calendar2-check"></i></a>
                             </div>
                         </div>
                         <div class="doctor-info">
-                            <h4>Dr. James Carter</h4>
-                            <span class="doctor-role">Orthodontics Specialist</span>
-                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>12+ years experience</span>
+                            <h4>Dr. Selamawit Alemu</h4>
+                            <span class="doctor-role">General &amp; Cosmetic Dentistry</span>
+                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>Fillings, Crowns &amp;
+                                Scaling</span>
                         </div>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
                     <div class="doctor-card">
                         <div class="doctor-img">
-                            <img src="img/team-3.jpg" alt="Dr. Emily Nguyen">
+                            <img src="img/team-3.jpg" alt="Dr. Dawit Haile">
                             <div class="doctor-social">
-                                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="tel:+251916350609" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
+                                <a href="mailto:info@tonadental.com" aria-label="Email"><i
+                                        class="bi bi-envelope-fill"></i></a>
+                                <a href="quote.html" aria-label="Book Appointment"><i
+                                        class="bi bi-calendar2-check"></i></a>
                             </div>
                         </div>
                         <div class="doctor-info">
-                            <h4>Dr. Emily Nguyen</h4>
-                            <span class="doctor-role">Cosmetic Dentistry</span>
-                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>10+ years experience</span>
+                            <h4>Dr. Dawit Haile</h4>
+                            <span class="doctor-role">Endodontics &amp; Pediatric Care</span>
+                            <span class="doctor-exp"><i class="bi bi-award-fill"></i>Root Canal &amp; Children's
+                                Dentistry</span>
                         </div>
                     </div>
                 </div>
+            </div>
+            <div class="text-center mt-5 wow fadeInUp" data-wow-delay=".2s">
+                <a href="team.html" class="btn btn-outline-light btn-lg">Meet Our Full Clinical Team <i
+                        class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
     </section>
@@ -629,6 +688,10 @@
                     </div>
                 </div>
             </div>
+            <div class="text-center mt-5 wow fadeInUp" data-wow-delay=".2s">
+                <a href="testimonial.html" class="btn btn-outline-primary btn-lg">Read More Patient Stories <i
+                        class="bi bi-arrow-right ms-1"></i></a>
+            </div>
         </div>
     </section>
     <!-- Testimonials End -->
@@ -698,6 +761,11 @@
                             </div>
                         </div>
                     </div>
+                    <div class="text-center mt-5 wow fadeInUp" data-wow-delay=".3s">
+                        <p class="mb-3 text-muted">Have more questions about our services or need to book directly?</p>
+                        <a href="contact.html" class="btn btn-glow">Contact Our Clinic <i
+                                class="bi bi-arrow-right ms-1"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -726,8 +794,8 @@
                     <div class="footer-social">
                         <a href="tel:+251916350609" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
                         <a href="mailto:info@tonadental.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
-                        <a href="#services" aria-label="Services"><i class="bi bi-shield-check"></i></a>
-                        <a href="#faq" aria-label="FAQ"><i class="bi bi-question-circle"></i></a>
+                        <a href="service.html" aria-label="Services"><i class="bi bi-shield-check"></i></a>
+                        <a href="contact.html" aria-label="Contact"><i class="bi bi-geo-alt-fill"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6">
@@ -735,22 +803,24 @@
                     <ul class="footer-links">
                         <li><a href="index.html"><i class="bi bi-arrow-right"></i>Home</a></li>
                         <li><a href="about.html"><i class="bi bi-arrow-right"></i>About Us</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Our Services</a></li>
-                        <li><a href="#faq"><i class="bi bi-arrow-right"></i>FAQs</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Our Services</a></li>
+                        <li><a href="team.html"><i class="bi bi-arrow-right"></i>Meet the Team</a></li>
                         <li><a href="contact.html"><i class="bi bi-arrow-right"></i>Contact Us</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <h5>Dental Services</h5>
                     <ul class="footer-links">
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Dental Checkup &amp; Consult</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Teeth Cleaning (Scaling)</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Tooth Extractions</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Fillings &amp; Restorations</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Root Canal Treatment</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Crowns, Bridges &amp; Dentures</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Pediatric Dental Care</a></li>
-                        <li><a href="#services"><i class="bi bi-arrow-right"></i>Emergency Dental Care</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Dental Checkup &amp; Consult</a>
+                        </li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Teeth Cleaning (Scaling)</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Tooth Extractions</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Fillings &amp; Restorations</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Root Canal Treatment</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Crowns, Bridges &amp; Dentures</a>
+                        </li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Pediatric Dental Care</a></li>
+                        <li><a href="service.html"><i class="bi bi-arrow-right"></i>Emergency Dental Care</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-6">
@@ -796,6 +866,10 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "PycV8BTgrFIopfWA9Y6jI"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
+
 </body>
 
 </html>

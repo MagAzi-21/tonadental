@@ -48,25 +48,13 @@
     });
 
     /* ---------- Language Selector ---------- */
-    $(document).on('click', '.topbar-lang .dropdown-item', function (e) {
-        e.preventDefault();
+    $(document).on('click', '.topbar-lang .dropdown-item', function () {
         var lang = $(this).data('lang');
-        var label = $(this).text();
-        $('.topbar-lang .dropdown-item').removeClass('active');
-        $(this).addClass('active');
-        $('.topbar-lang > a').html('<i class="bi bi-globe2"></i>' + label);
-        localStorage.setItem('lang', lang);
-    });
-
-    var savedLang = localStorage.getItem('lang');
-    if (savedLang) {
-        $('.topbar-lang .dropdown-item').removeClass('active');
-        $('.topbar-lang .dropdown-item[data-lang="' + savedLang + '"]').addClass('active');
-        var langLabel = $('.topbar-lang .dropdown-item.active').text();
-        if (langLabel) {
-            $('.topbar-lang > a').html('<i class="bi bi-globe2"></i>' + langLabel);
+        if (lang) {
+            localStorage.setItem('preferredLang', lang);
         }
-    }
+        // Allow natural link navigation to target language page
+    });
 
     /* ---------- Back to top ---------- */
     var backToTop = function () {
