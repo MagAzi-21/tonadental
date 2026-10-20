@@ -3311,18 +3311,9 @@ img {
     display: block;
     text-align: center;
 }
-.navbar-logo {
-    height: 48px;
-    width: auto;
-    max-width: 240px;
-    object-fit: contain;
-    display: block;
-}
+
 @media (max-width: 576px) {
-    .navbar-logo {
-        height: 38px;
-        max-width: 180px;
-    }
+    
     .exp-badge {
         width: 125px;
         height: 125px;
@@ -3337,16 +3328,59 @@ img {
         font-size: .6rem !important;
     }
 }
-[data-theme="dark"] .navbar-logo {
-    filter: drop-shadow(0 0 1px rgba(255,255,255,0.85)) drop-shadow(0 0 6px rgba(255,255,255,0.25));
-}
-.footer-logo {
-    height: 48px;
+[data-theme="dark"] 
+
+
+
+/* Logo Visibility & Sizing */
+.navbar-logo {
+    height: 62px;
     width: auto;
-    max-width: 240px;
+    max-width: 290px;
     object-fit: contain;
-    background: #ffffff;
-    padding: 6px 14px;
-    border-radius: 10px;
+    display: block;
+    transition: height .3s var(--ease);
+}
+.site-navbar .logo-dark-nav {
+    display: block;
+}
+.site-navbar .logo-light-nav {
+    display: none;
+}
+/* When scrolled in light theme */
+.site-navbar.scrolled:not([data-theme="dark"]) .logo-dark-nav {
+    display: none;
+}
+.site-navbar.scrolled:not([data-theme="dark"]) .logo-light-nav {
+    display: block;
+}
+/* When dark theme active */
+[data-theme="dark"] .site-navbar .logo-dark-nav,
+[data-theme="dark"] .site-navbar.scrolled .logo-dark-nav {
+    display: block !important;
+}
+[data-theme="dark"] .site-navbar .logo-light-nav,
+[data-theme="dark"] .site-navbar.scrolled .logo-light-nav {
+    display: none !important;
+}
+
+@media (max-width: 991px) {
+    .navbar-logo {
+        height: 52px;
+        max-width: 240px;
+    }
+}
+@media (max-width: 576px) {
+    .navbar-logo {
+        height: 44px;
+        max-width: 195px;
+    }
+}
+
+.footer-logo {
+    height: 60px;
+    width: auto;
+    max-width: 280px;
+    object-fit: contain;
     display: inline-block;
 }
