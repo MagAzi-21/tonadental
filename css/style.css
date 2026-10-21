@@ -458,7 +458,7 @@ img {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 18px 0;
+    padding: 13px 0;
     background: var(--navy);
     transition: all .45s var(--ease);
 }
@@ -3269,4 +3269,375 @@ img {
 
 [data-theme="dark"] .faq-accordion .accordion-body {
     color: #CBD5E1;
+}
+/* User requested custom updates */
+
+.exp-badge {
+    position: absolute;
+    bottom: -20px;
+    left: 15px;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: var(--grad-ocean);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--glow);
+    z-index: 2;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.exp-badge strong {
+    font-family: var(--font-display);
+    font-size: 1.15rem !important;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 2px;
+    display: block;
+    max-width: 125px;
+    word-break: break-word;
+    text-align: center;
+}
+.exp-badge span {
+    font-size: .68rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.25;
+    opacity: .95;
+    display: block;
+    text-align: center;
+}
+
+@media (max-width: 576px) {
+    
+    .exp-badge {
+        width: 125px;
+        height: 125px;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -35px;
+    }
+    .exp-badge strong {
+        font-size: 1rem !important;
+    }
+    .exp-badge span {
+        font-size: .6rem !important;
+    }
+}
+
+/* ===================================================
+   Navbar & Footer Logo - Medium Sized & Perfectly Fitted
+   =================================================== */
+.site-navbar .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    padding: 0;
+    margin-right: 1.5rem;
+}
+
+.navbar-logo {
+    height: 54px;
+    width: auto;
+    max-width: 250px;
+    object-fit: contain;
+    display: block;
+    vertical-align: middle;
+    transition: all .25s ease;
+}
+
+/* Default state: Navbar is dark navy background at top of page */
+.site-navbar .logo-dark-nav {
+    display: block !important;
+}
+.site-navbar .logo-light-nav {
+    display: none !important;
+}
+
+/* When scrolled in Light Mode: navbar background becomes white, show navy logo */
+html:not([data-theme="dark"]) .site-navbar.scrolled .logo-dark-nav {
+    display: none !important;
+}
+html:not([data-theme="dark"]) .site-navbar.scrolled .logo-light-nav {
+    display: block !important;
+}
+
+/* In Dark Mode: navbar stays dark navy always, always show crisp white logo */
+html[data-theme="dark"] .site-navbar .logo-dark-nav,
+html[data-theme="dark"] .site-navbar.scrolled .logo-dark-nav {
+    display: block !important;
+}
+html[data-theme="dark"] .site-navbar .logo-light-nav,
+html[data-theme="dark"] .site-navbar.scrolled .logo-light-nav {
+    display: none !important;
+}
+
+/* When navbar is scrolled: slightly sleek */
+.site-navbar.scrolled .navbar-logo {
+    height: 46px;
+    max-width: 215px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .site-navbar {
+        padding: 11px 0;
+    }
+    .navbar-logo {
+        height: 48px;
+        max-width: 220px;
+    }
+    .site-navbar.scrolled .navbar-logo {
+        height: 42px;
+        max-width: 195px;
+    }
+}
+@media (max-width: 576px) {
+    .site-navbar {
+        padding: 10px 0;
+    }
+    .navbar-logo {
+        height: 42px;
+        max-width: 190px;
+    }
+    .site-navbar.scrolled .navbar-logo {
+        height: 38px;
+        max-width: 170px;
+    }
+}
+
+.footer-logo {
+    height: 60px;
+    width: auto;
+    max-width: 270px;
+    object-fit: contain;
+    display: inline-block;
+}
+
+
+/* Dark mode section-mint & text visibility fix */
+[data-theme="dark"] .section-mint {
+    background: linear-gradient(135deg, #0d172e 0%, #111f3d 100%) !important;
+}
+[data-theme="dark"] .section-mint .section-head h2,
+[data-theme="dark"] .section-head h2 {
+    color: #F8FAFC !important;
+}
+[data-theme="dark"] .section-mint .section-head p,
+[data-theme="dark"] .section-head p {
+    color: #94A3B8 !important;
+}
+[data-theme="dark"] .eyebrow {
+    color: var(--sky) !important;
+}
+[data-theme="dark"] .section-mint .service-card {
+    background: #1E293B !important;
+    border-color: #334155 !important;
+}
+
+
+/* Testimonial avatar icon styling (replaces images with sleek vector avatars) */
+.t-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(2, 132, 199, .12) 0%, rgba(16, 185, 129, .15) 100%);
+    color: var(--ocean);
+    font-size: 1.35rem;
+    border: 2px solid rgba(2, 132, 199, .22);
+    flex-shrink: 0;
+}
+[data-theme="dark"] .t-avatar {
+    background: rgba(56, 189, 248, .12);
+    color: var(--sky);
+    border-color: rgba(56, 189, 248, .28);
+}
+
+
+/* ---------- Custom Appointment Confirmation Modal & Notification ---------- */
+.appt-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, .75);
+    backdrop-filter: blur(8px);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease, visibility .3s ease;
+}
+
+.appt-modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.appt-modal-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    max-width: 480px;
+    width: 100%;
+    padding: 32px 28px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, .25);
+    transform: translateY(20px) scale(0.95);
+    transition: transform .35s cubic-bezier(.22, .68, .25, 1);
+    position: relative;
+}
+
+[data-theme="dark"] .appt-modal-card {
+    background: #1E293B;
+    border-color: #334155;
+    color: #F8FAFC;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .5);
+}
+
+.appt-modal-overlay.active .appt-modal-card {
+    transform: translateY(0) scale(1);
+}
+
+.appt-modal-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(16, 185, 129, .15) 0%, rgba(2, 132, 199, .2) 100%);
+    color: #10B981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    box-shadow: 0 10px 24px rgba(16, 185, 129, .25);
+    animation: apptPulse 2s infinite;
+}
+
+[data-theme="dark"] .appt-modal-icon {
+    background: rgba(16, 185, 129, .2);
+    color: #34D399;
+}
+
+@keyframes apptPulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, .4); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 14px rgba(16, 185, 129, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.appt-modal-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.45rem;
+    margin-bottom: 6px;
+    color: #0F172A;
+}
+
+[data-theme="dark"] .appt-modal-title {
+    color: #F8FAFC;
+}
+
+.appt-modal-subtitle {
+    color: var(--slate);
+    font-size: .92rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+[data-theme="dark"] .appt-modal-subtitle {
+    color: #94A3B8;
+}
+
+.appt-summary-box {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 16px 18px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+[data-theme="dark"] .appt-summary-box {
+    background: #0F172A;
+    border-color: #334155;
+}
+
+.appt-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    font-size: .88rem;
+    border-bottom: 1px dashed #E2E8F0;
+}
+
+[data-theme="dark"] .appt-summary-row {
+    border-color: #334155;
+}
+
+.appt-summary-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.appt-summary-row .label {
+    color: var(--slate);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+[data-theme="dark"] .appt-summary-row .label {
+    color: #94A3B8;
+}
+
+.appt-summary-row .value {
+    font-weight: 700;
+    color: #0F172A;
+    text-align: right;
+    max-width: 60%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+[data-theme="dark"] .appt-summary-row .value {
+    color: #F8FAFC;
+}
+
+.appt-modal-footer-note {
+    font-size: .82rem;
+    color: var(--slate);
+    margin-bottom: 22px;
+    line-height: 1.4;
+}
+
+[data-theme="dark"] .appt-modal-footer-note {
+    color: #94A3B8;
+}
+
+.appt-modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.appt-modal-actions .btn {
+    flex: 1;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 700;
+    font-size: .92rem;
+    min-height: 44px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
 }

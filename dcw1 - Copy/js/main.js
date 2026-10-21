@@ -549,11 +549,6 @@
         // Show custom modal instead of generic alert
         showCustomAppointmentModal(savedAppt);
     }
-);
-        }
-
-        alert('✅ Thank you! Your appointment request for ' + sVal + ' on ' + dVal + ' has been received. Our reception desk at Yenigist Dental Clinic will call ' + pVal + ' shortly to confirm.');
-    }
 
     $(document).on('submit', 'form.booking-bar, .booking-bar form', function (e) {
         e.preventDefault();
