@@ -458,7 +458,7 @@ img {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 18px 0;
+    padding: 13px 0;
     background: var(--navy);
     transition: all .45s var(--ease);
 }
@@ -3328,59 +3328,134 @@ img {
         font-size: .6rem !important;
     }
 }
-[data-theme="dark"] 
 
+/* ===================================================
+   Navbar & Footer Logo - Medium Sized & Perfectly Fitted
+   =================================================== */
+.site-navbar .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    padding: 0;
+    margin-right: 1.5rem;
+}
 
-
-/* Logo Visibility & Sizing */
 .navbar-logo {
-    height: 62px;
+    height: 54px;
     width: auto;
-    max-width: 290px;
+    max-width: 250px;
     object-fit: contain;
     display: block;
-    transition: height .3s var(--ease);
+    vertical-align: middle;
+    transition: all .25s ease;
 }
+
+/* Default state: Navbar is dark navy background at top of page */
 .site-navbar .logo-dark-nav {
-    display: block;
-}
-.site-navbar .logo-light-nav {
-    display: none;
-}
-/* When scrolled in light theme */
-.site-navbar.scrolled:not([data-theme="dark"]) .logo-dark-nav {
-    display: none;
-}
-.site-navbar.scrolled:not([data-theme="dark"]) .logo-light-nav {
-    display: block;
-}
-/* When dark theme active */
-[data-theme="dark"] .site-navbar .logo-dark-nav,
-[data-theme="dark"] .site-navbar.scrolled .logo-dark-nav {
     display: block !important;
 }
-[data-theme="dark"] .site-navbar .logo-light-nav,
-[data-theme="dark"] .site-navbar.scrolled .logo-light-nav {
+.site-navbar .logo-light-nav {
     display: none !important;
 }
 
+/* When scrolled in Light Mode: navbar background becomes white, show navy logo */
+html:not([data-theme="dark"]) .site-navbar.scrolled .logo-dark-nav {
+    display: none !important;
+}
+html:not([data-theme="dark"]) .site-navbar.scrolled .logo-light-nav {
+    display: block !important;
+}
+
+/* In Dark Mode: navbar stays dark navy always, always show crisp white logo */
+html[data-theme="dark"] .site-navbar .logo-dark-nav,
+html[data-theme="dark"] .site-navbar.scrolled .logo-dark-nav {
+    display: block !important;
+}
+html[data-theme="dark"] .site-navbar .logo-light-nav,
+html[data-theme="dark"] .site-navbar.scrolled .logo-light-nav {
+    display: none !important;
+}
+
+/* When navbar is scrolled: slightly sleek */
+.site-navbar.scrolled .navbar-logo {
+    height: 46px;
+    max-width: 215px;
+}
+
+/* Responsive adjustments */
 @media (max-width: 991px) {
+    .site-navbar {
+        padding: 11px 0;
+    }
     .navbar-logo {
-        height: 52px;
-        max-width: 240px;
+        height: 48px;
+        max-width: 220px;
+    }
+    .site-navbar.scrolled .navbar-logo {
+        height: 42px;
+        max-width: 195px;
     }
 }
 @media (max-width: 576px) {
+    .site-navbar {
+        padding: 10px 0;
+    }
     .navbar-logo {
-        height: 44px;
-        max-width: 195px;
+        height: 42px;
+        max-width: 190px;
+    }
+    .site-navbar.scrolled .navbar-logo {
+        height: 38px;
+        max-width: 170px;
     }
 }
 
 .footer-logo {
     height: 60px;
     width: auto;
-    max-width: 280px;
+    max-width: 270px;
     object-fit: contain;
     display: inline-block;
+}
+
+
+/* Dark mode section-mint & text visibility fix */
+[data-theme="dark"] .section-mint {
+    background: linear-gradient(135deg, #0d172e 0%, #111f3d 100%) !important;
+}
+[data-theme="dark"] .section-mint .section-head h2,
+[data-theme="dark"] .section-head h2 {
+    color: #F8FAFC !important;
+}
+[data-theme="dark"] .section-mint .section-head p,
+[data-theme="dark"] .section-head p {
+    color: #94A3B8 !important;
+}
+[data-theme="dark"] .eyebrow {
+    color: var(--sky) !important;
+}
+[data-theme="dark"] .section-mint .service-card {
+    background: #1E293B !important;
+    border-color: #334155 !important;
+}
+
+
+/* Testimonial avatar icon styling (replaces images with sleek vector avatars) */
+.t-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(2, 132, 199, .12) 0%, rgba(16, 185, 129, .15) 100%);
+    color: var(--ocean);
+    font-size: 1.35rem;
+    border: 2px solid rgba(2, 132, 199, .22);
+    flex-shrink: 0;
+}
+[data-theme="dark"] .t-avatar {
+    background: rgba(56, 189, 248, .12);
+    color: var(--sky);
+    border-color: rgba(56, 189, 248, .28);
 }
