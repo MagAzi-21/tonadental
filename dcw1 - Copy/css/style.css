@@ -3459,3 +3459,185 @@ html[data-theme="dark"] .site-navbar.scrolled .logo-light-nav {
     color: var(--sky);
     border-color: rgba(56, 189, 248, .28);
 }
+
+
+/* ---------- Custom Appointment Confirmation Modal & Notification ---------- */
+.appt-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, .75);
+    backdrop-filter: blur(8px);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s ease, visibility .3s ease;
+}
+
+.appt-modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.appt-modal-card {
+    background: #FFFFFF;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    max-width: 480px;
+    width: 100%;
+    padding: 32px 28px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(15, 23, 42, .25);
+    transform: translateY(20px) scale(0.95);
+    transition: transform .35s cubic-bezier(.22, .68, .25, 1);
+    position: relative;
+}
+
+[data-theme="dark"] .appt-modal-card {
+    background: #1E293B;
+    border-color: #334155;
+    color: #F8FAFC;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, .5);
+}
+
+.appt-modal-overlay.active .appt-modal-card {
+    transform: translateY(0) scale(1);
+}
+
+.appt-modal-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(16, 185, 129, .15) 0%, rgba(2, 132, 199, .2) 100%);
+    color: #10B981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    box-shadow: 0 10px 24px rgba(16, 185, 129, .25);
+    animation: apptPulse 2s infinite;
+}
+
+[data-theme="dark"] .appt-modal-icon {
+    background: rgba(16, 185, 129, .2);
+    color: #34D399;
+}
+
+@keyframes apptPulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, .4); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 14px rgba(16, 185, 129, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.appt-modal-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.45rem;
+    margin-bottom: 6px;
+    color: #0F172A;
+}
+
+[data-theme="dark"] .appt-modal-title {
+    color: #F8FAFC;
+}
+
+.appt-modal-subtitle {
+    color: var(--slate);
+    font-size: .92rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+[data-theme="dark"] .appt-modal-subtitle {
+    color: #94A3B8;
+}
+
+.appt-summary-box {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 16px 18px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+[data-theme="dark"] .appt-summary-box {
+    background: #0F172A;
+    border-color: #334155;
+}
+
+.appt-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    font-size: .88rem;
+    border-bottom: 1px dashed #E2E8F0;
+}
+
+[data-theme="dark"] .appt-summary-row {
+    border-color: #334155;
+}
+
+.appt-summary-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.appt-summary-row .label {
+    color: var(--slate);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+[data-theme="dark"] .appt-summary-row .label {
+    color: #94A3B8;
+}
+
+.appt-summary-row .value {
+    font-weight: 700;
+    color: #0F172A;
+    text-align: right;
+    max-width: 60%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+[data-theme="dark"] .appt-summary-row .value {
+    color: #F8FAFC;
+}
+
+.appt-modal-footer-note {
+    font-size: .82rem;
+    color: var(--slate);
+    margin-bottom: 22px;
+    line-height: 1.4;
+}
+
+[data-theme="dark"] .appt-modal-footer-note {
+    color: #94A3B8;
+}
+
+.appt-modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.appt-modal-actions .btn {
+    flex: 1;
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 700;
+    font-size: .92rem;
+    min-height: 44px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}

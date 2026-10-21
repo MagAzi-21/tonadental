@@ -376,6 +376,154 @@
     });
 
 
+    
+    /* ---------- Custom Yenigist Appointment Modal Notification ---------- */
+    var I18N_NOTIF = {
+        'en': {
+            title: 'Appointment Request Received!',
+            subtitle: 'Thank you for choosing Yenigist Speciality Dental Clinic.',
+            bookingId: 'Reference ID',
+            service: 'Service',
+            date: 'Date',
+            phone: 'Contact Phone',
+            location: 'Location',
+            locValue: 'Kazanchis, in front of Elilly Hotel',
+            note: 'Our clinic reception desk will call your phone shortly to confirm your exact appointment slot.',
+            callBtn: 'Call 0938218888',
+            doneBtn: 'Great, Thank You!'
+        },
+        'amh': {
+            title: 'የቀጠሮ ጥያቄዎ ደርሶናል!',
+            subtitle: 'የየንግሥት ስፔሻሊቲ የጥርስ ክሊኒክን ስለመረጡ እናመሰግናለን።',
+            bookingId: 'የቀጠሮ መለያ',
+            service: 'የህክምና አይነት',
+            date: 'የተመረጠ ቀን',
+            phone: 'ስልክ ቁጥር',
+            location: 'አድራሻ',
+            locValue: 'ካዛንቺስ፣ ከኤሊሊ ሆቴል ፊት ለፊት',
+            note: 'የክሊኒካችን የደንበኞች መቀበያ ቡድን የቀጠሮ ሰዓትዎን ለማረጋገጥ በቅርቡ በስልክ ይደውልልዎታል።',
+            callBtn: '0938218888 ይደውሉ',
+            doneBtn: 'እሺ፣ እናመሰግናለን'
+        },
+        'ara': {
+            title: 'تم استلام طلب الموعد بنجاح!',
+            subtitle: 'شكراً لاختيارك عيادة ينجيست التخصصية لطب الأسنان.',
+            bookingId: 'رقم الحجز',
+            service: 'الخدمة المطلوبة',
+            date: 'التاريخ المحدد',
+            phone: 'رقم الهاتف',
+            location: 'الموقع',
+            locValue: 'كازانتشيس، أمام فندق إليلي الدولي',
+            note: 'سيتصل بك موظف الاستقبال لدينا قريباً لتأكيد الموعد.',
+            callBtn: 'اتصل 0938218888',
+            doneBtn: 'حسناً، شكراً'
+        },
+        'fra': {
+            title: 'Demande de rendez-vous reçue !',
+            subtitle: 'Merci d\'avoir choisi la clinique dentaire spécialisée Yenigist.',
+            bookingId: 'N° de référence',
+            service: 'Traitement',
+            date: 'Date souhaitée',
+            phone: 'Téléphone',
+            location: 'Adresse',
+            locValue: 'Kazanchis, en face de l\'hôtel Elilly',
+            note: 'Notre équipe d\'accueil vous contactera très rapidement par téléphone pour confirmer votre créneau.',
+            callBtn: 'Appeler 0938218888',
+            doneBtn: 'Parfait, merci !'
+        },
+        'ita': {
+            title: 'Richiesta di appuntamento ricevuta!',
+            subtitle: 'Grazie per aver scelto la clinica dentistica specializzata Yenigist.',
+            bookingId: 'Codice prenotazione',
+            service: 'Prestazione',
+            date: 'Data richiesta',
+            phone: 'Telefono',
+            location: 'Posizione',
+            locValue: 'Kazanchis, di fronte all\'hotel Elilly',
+            note: 'La nostra reception vi contatterà a breve al telefono per confermare l\'orario esatto.',
+            callBtn: 'Chiama 0938218888',
+            doneBtn: 'Perfetto, grazie !'
+        },
+        'spa': {
+            title: '¡Solicitud de cita recibida!',
+            subtitle: 'Gracias por elegir la Clínica Dental Especializada Yenigist.',
+            bookingId: 'Nº de reserva',
+            service: 'Servicio',
+            date: 'Fecha preferida',
+            phone: 'Teléfono',
+            location: 'Ubicación',
+            locValue: 'Kazanchis, frente al Hotel Elilly',
+            note: 'Nuestro equipo de recepción le llamará muy pronto para confirmar su horario exacto.',
+            callBtn: 'Llamar al 0938218888',
+            doneBtn: '¡Entendido, gracias!'
+        }
+    };
+
+    function getSiteLang() {
+        var path = window.location.pathname.toLowerCase();
+        if (path.includes('-amh')) return 'amh';
+        if (path.includes('-ara')) return 'ara';
+        if (path.includes('-fra')) return 'fra';
+        if (path.includes('-ita')) return 'ita';
+        if (path.includes('-spa')) return 'spa';
+        return 'en';
+    }
+
+    function showCustomAppointmentModal(appt) {
+        var lang = getSiteLang();
+        var t = I18N_NOTIF[lang] || I18N_NOTIF['en'];
+
+        var $overlay = $('#apptCustomModalOverlay');
+        if (!$overlay.length) {
+            var modalHtml = '<div id="apptCustomModalOverlay" class="appt-modal-overlay">' +
+                '<div class="appt-modal-card">' +
+                    '<div class="appt-modal-icon"><i class="bi bi-check-lg"></i></div>' +
+                    '<h3 class="appt-modal-title" id="notifModalTitle"></h3>' +
+                    '<p class="appt-modal-subtitle" id="notifModalSubtitle"></p>' +
+                    '<div class="appt-summary-box">' +
+                        '<div class="appt-summary-row"><span class="label"><i class="bi bi-tag-fill text-primary"></i> <span id="lblId"></span></span><span class="value" id="notifId"></span></div>' +
+                        '<div class="appt-summary-row"><span class="label"><i class="bi bi-shield-plus text-primary"></i> <span id="lblService"></span></span><span class="value" id="notifService"></span></div>' +
+                        '<div class="appt-summary-row"><span class="label"><i class="bi bi-calendar-event text-primary"></i> <span id="lblDate"></span></span><span class="value" id="notifDate"></span></div>' +
+                        '<div class="appt-summary-row"><span class="label"><i class="bi bi-telephone-fill text-primary"></i> <span id="lblPhone"></span></span><span class="value" id="notifPhone"></span></div>' +
+                        '<div class="appt-summary-row"><span class="label"><i class="bi bi-geo-alt-fill text-primary"></i> <span id="lblLoc"></span></span><span class="value" id="notifLoc"></span></div>' +
+                    '</div>' +
+                    '<p class="appt-modal-footer-note" id="notifFooterNote"></p>' +
+                    '<div class="appt-modal-actions">' +
+                        '<a href="tel:+251938218888" class="btn btn-outline-primary" id="notifCallBtn"><i class="bi bi-telephone-fill"></i> <span></span></a>' +
+                        '<button type="button" class="btn btn-primary btn-glow" id="notifCloseBtn"></button>' +
+                    '</div>' +
+                '</div>' +
+            '</div>';
+            $('body').append(modalHtml);
+            $overlay = $('#apptCustomModalOverlay');
+
+            $overlay.on('click', function (e) {
+                if ($(e.target).is('#apptCustomModalOverlay') || $(e.target).closest('#notifCloseBtn').length) {
+                    $overlay.removeClass('active');
+                }
+            });
+        }
+
+        // Fill strings
+        $('#notifModalTitle').text(t.title);
+        $('#notifModalSubtitle').text(t.subtitle);
+        $('#lblId').text(t.bookingId);
+        $('#notifId').text(appt.id || 'APT-CONFIRMED');
+        $('#lblService').text(t.service);
+        $('#notifService').text(appt.service);
+        $('#lblDate').text(t.date);
+        $('#notifDate').text(appt.date);
+        $('#lblPhone').text(t.phone);
+        $('#notifPhone').text(appt.phone);
+        $('#lblLoc').text(t.location);
+        $('#notifLoc').text(t.locValue);
+        $('#notifFooterNote').text(t.note);
+        $('#notifCallBtn span').text(t.callBtn);
+        $('#notifCloseBtn').text(t.doneBtn);
+
+        $overlay.addClass('active');
+    }
+
     /* ---------- Universal Booking Bar Submission Handler ---------- */
     function handleBookingBarSubmit(formElement) {
         var $form = $(formElement);
@@ -383,16 +531,25 @@
         var dVal = $form.find('#book-date, input[type="date"]').val() || new Date().toISOString().split('T')[0];
         var pVal = $form.find('#book-phone, input[type="tel"]').val() || '0938218888';
 
+        var savedAppt = {
+            id: 'APT-' + Math.floor(1000 + Math.random() * 9000),
+            name: 'Website Patient (' + pVal + ')',
+            phone: pVal,
+            service: sVal,
+            date: dVal,
+            time: 'Morning Slot',
+            notes: 'Booked via Quick Booking Bar',
+            source: 'Quick Booking Bar'
+        };
+
         if (window.YenigistStore) {
-            window.YenigistStore.addAppointment({
-                name: 'Website Patient (' + pVal + ')',
-                phone: pVal,
-                service: sVal,
-                date: dVal,
-                time: 'Morning Slot',
-                notes: 'Booked via Quick Booking Bar',
-                source: 'Quick Booking Bar'
-            });
+            savedAppt = window.YenigistStore.addAppointment(savedAppt);
+        }
+
+        // Show custom modal instead of generic alert
+        showCustomAppointmentModal(savedAppt);
+    }
+);
         }
 
         alert('✅ Thank you! Your appointment request for ' + sVal + ' on ' + dVal + ' has been received. Our reception desk at Yenigist Dental Clinic will call ' + pVal + ' shortly to confirm.');
