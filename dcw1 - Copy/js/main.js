@@ -183,7 +183,7 @@
         initBaSlider($(this));
     });
 
-    /* ---------- Booking wizard (quote.html) ---------- */
+        /* ---------- Booking wizard (quote.html) ---------- */
     var initWizard = function () {
         var $wizard = $('#bookingWizard');
         if (!$wizard.length) return;
@@ -222,46 +222,71 @@
             }
         });
 
+        // Service option picker
+        $wizard.on('click', '.service-option', function () {
+            $(this).closest('.row').find('.service-option').removeClass('selected');
+            $(this).addClass('selected');
+            $wizard.find('.rs-service').text($(this).find('h5').text().trim());
+        });
+
+        // Date input change
+        $wizard.on('change', 'input[type="date"]', function () {
+            var val = $(this).val();
+            if (val) {
+                $wizard.find('.rs-date').text(val);
+            }
+        });
+
+        // Time select change
+        $wizard.on('change', 'select.form-flat', function () {
+            var val = $(this).val();
+            if (val && val.includes('—')) {
+                $wizard.find('.rs-time').text(val);
+            }
+        });
+
+        // Live name sync
+        $wizard.on('input', '.js-name', function () {
+            var v = $(this).val() || 'Patient Name';
+            $wizard.find('.rs-name').text(v);
+        });
+
+        // Live phone sync
+        $wizard.on('input', 'input[type="tel"]', function () {
+            var v = $(this).val() || '0938218888';
+            $wizard.find('.rs-phone').text(v);
+        });
+
+        // CONFIRM & SUBMIT
         $wizard.on('click', '.js-confirm', function (e) {
             e.preventDefault();
+
+            var pName = $wizard.find('.js-name').val() || $wizard.find('.rs-name').text() || 'Patient';
+            var pPhone = $wizard.find('input[type="tel"]').val() || '0938218888';
+            var pEmail = $wizard.find('input[type="email"]').val() || '';
+            var pService = $wizard.find('.rs-service').text() || $wizard.find('.service-option.selected h5').text() || 'General Dental Checkup';
+            var pDate = $wizard.find('input[type="date"]').val() || new Date().toISOString().split('T')[0];
+            var pTime = $wizard.find('.rs-time').text() || $wizard.find('select.form-flat').val() || '10:00 AM';
+            var pNotes = $wizard.find('textarea').val() || '';
+
+            if (window.YenigistStore) {
+                window.YenigistStore.addAppointment({
+                    name: pName,
+                    phone: pPhone,
+                    email: pEmail,
+                    service: pService,
+                    date: pDate,
+                    time: pTime,
+                    notes: pNotes,
+                    source: 'Website Booking Wizard'
+                });
+            }
+
             $panels.hide();
             $wizard.find('.wizard-success').fadeIn(400).css('display', 'block');
             $wizard.find('.step-indicator').find('.step').addClass('done');
             $progress[0].style.setProperty('--progress', '100%');
             $('html, body').animate({ scrollTop: $wizard.offset().top - 110 }, 500, 'easeInOutExpo');
-        });
-
-        // Service option picker
-        $wizard.on('click', '.service-option', function () {
-            $(this).closest('.row').find('.service-option').removeClass('selected');
-            $(this).addClass('selected');
-            $wizard.find('.rs-service').text($(this).find('h5').text());
-        });
-
-        // Date option picker
-        $wizard.on('click', '.date-option', function () {
-            $(this).closest('.row').find('.date-option').removeClass('selected');
-            $(this).addClass('selected');
-            var d = $(this).data('value') || $(this).text().trim();
-            $wizard.find('.rs-date').text(d);
-        });
-
-        // Time option picker
-        $wizard.on('click', '.time-option', function () {
-            $(this).closest('.row').find('.time-option').removeClass('selected');
-            $(this).addClass('selected');
-            $wizard.find('.rs-time').text($(this).text().trim());
-        });
-
-        // Live name sync
-        $wizard.on('input', '.js-name', function () {
-            var v = $(this).val() || 'Your Name';
-            $wizard.find('.rs-name').text(v);
-        });
-
-        // Live service sync from select
-        $wizard.on('change', '.js-service-select', function () {
-            $wizard.find('.rs-service').text($(this).find('option:selected').text());
         });
 
         update();
@@ -328,5 +353,86 @@
         });
     };
     $(window).on('load resize', bindEqualHeights);
+
+
+    
+    $('.booking-bar form').on('submit', function (e) {
+        e.preventDefault();
+        var sVal = $('#book-service').val() || 'General Dental Checkup';
+        var dVal = $('#book-date').val() || new Date().toISOString().split('T')[0];
+        var pVal = $('#book-phone').val() || '0938218888';
+
+        if (window.YenigistStore) {
+            window.YenigistStore.addAppointment({
+                name: 'Website Quick Booking',
+                phone: pVal,
+                service: sVal,
+                date: dVal,
+                time: 'Morning Slot',
+                source: 'Quick Booking Bar'
+            });
+        }
+        alert('Thank you! Your appointment request has been received. Our reception team at Yenigist Dental Clinic will call ' + pVal + ' to confirm.');
+    });
+
+
+    /* ---------- Universal Booking Bar Submission Handler ---------- */
+    function handleBookingBarSubmit(formElement) {
+        var $form = $(formElement);
+        var sVal = $form.find('#book-service, select').val() || 'General Dental Checkup & Consultation';
+        var dVal = $form.find('#book-date, input[type="date"]').val() || new Date().toISOString().split('T')[0];
+        var pVal = $form.find('#book-phone, input[type="tel"]').val() || '0938218888';
+
+        if (window.YenigistStore) {
+            window.YenigistStore.addAppointment({
+                name: 'Website Patient (' + pVal + ')',
+                phone: pVal,
+                service: sVal,
+                date: dVal,
+                time: 'Morning Slot',
+                notes: 'Booked via Quick Booking Bar',
+                source: 'Quick Booking Bar'
+            });
+        }
+
+        alert('✅ Thank you! Your appointment request for ' + sVal + ' on ' + dVal + ' has been received. Our reception desk at Yenigist Dental Clinic will call ' + pVal + ' shortly to confirm.');
+    }
+
+    $(document).on('submit', 'form.booking-bar, .booking-bar form', function (e) {
+        e.preventDefault();
+        handleBookingBarSubmit(this);
+    });
+
+    $(document).on('click', '.booking-bar .btn, .booking-bar button, .booking-bar a', function (e) {
+        e.preventDefault();
+        var form = $(this).closest('form')[0];
+        if (form) {
+            handleBookingBarSubmit(form);
+        }
+    });
+
+    /* ---------- Contact Page Form Submission Handler ---------- */
+    $(document).on('submit', '.contact-form, form[action*="tel"]', function (e) {
+        if ($(this).hasClass('booking-bar')) return; // handled above
+        e.preventDefault();
+        var name = $(this).find('input[type="text"]').val() || 'Website Visitor';
+        var phone = $(this).find('input[type="tel"]').val() || '0938218888';
+        var service = $(this).find('select').val() || 'General Dental Consultation';
+        var msg = $(this).find('textarea').val() || '';
+
+        if (window.YenigistStore) {
+            window.YenigistStore.addAppointment({
+                name: name,
+                phone: phone,
+                service: service,
+                date: new Date().toISOString().split('T')[0],
+                time: 'Contact Request',
+                notes: msg,
+                source: 'Contact Form'
+            });
+        }
+        alert('✅ Thank you ' + name + '! Your request has been sent to our clinic reception. We will contact you at ' + phone + ' promptly.');
+        this.reset();
+    });
 
 })(jQuery);
